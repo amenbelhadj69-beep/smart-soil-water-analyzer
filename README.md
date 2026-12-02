@@ -1,0 +1,22 @@
+# Smart Soil & Water Analyzer
+
+3rd-year mini-project at ISET Charguia: a prototype that reads soil parameters and suggests which crops fit.
+
+## Architecture
+
+- **ESP32** collects the soil measurements and sends them over MQTT.
+- **Raspberry Pi 4** runs a FastAPI backend that receives the data, stores it and runs the analysis.
+- **Random Forest model**, trained on Google Colab and run on the Pi, recommends crops from the soil values.
+- **Flutter app** where the user enters the sample details (pH, conductivity, soil type, the crop they have in mind) and gets a report: soil condition, nutrient status, suitable crops and advice.
+
+## Limitations
+
+The model was trained on simulated and synthetic data, so this is a way to test the approach, not a tool to make real farming decisions with. Early research also showed that pH and conductivity alone aren't enough to choose a crop. Climate, drainage and lab tests still matter.
+
+## Tech
+
+IoT, ESP32, Raspberry Pi, MQTT, Flutter, FastAPI, machine learning.
+
+## Acknowledgements
+
+Thanks to our supervisor Sami Younsi, and to Mourad Azefzef and Mahdi Bousnina, who built this project with me.
