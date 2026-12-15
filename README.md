@@ -20,3 +20,14 @@ IoT, ESP32, Raspberry Pi, MQTT, Flutter, FastAPI, machine learning.
 ## Acknowledgements
 
 Thanks to our supervisor Sami Younsi, and to Mourad Azefzef and Mahdi Bousnina, who built this project with me.
+
+## What is in this repository
+
+| Folder | Content |
+|---|---|
+| `app/` | Flutter app that works on its own, with no backend calls |
+| `app_api_client/` | Flutter version that can call the FastAPI backend. It uses demo data by default (`useMockData = true` in `lib/main.dart`) |
+
+The ESP32 firmware, the FastAPI backend and the trained model are not included yet.
+
+To run either app: `flutter pub get`, then `flutter run` inside its folder.
